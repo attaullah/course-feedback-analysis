@@ -452,7 +452,7 @@ with tab_overview:
     st.markdown('<div class="section-header">📋 Full Score Table</div>', unsafe_allow_html=True)
     display_cols = ["Course", "Responses", "Weighted Score", "Grade", "RAG"]
     st.dataframe(
-        scores_filtered[display_cols].style.applymap(
+        scores_filtered[display_cols].style.map(
             lambda v: "background-color: #065f46; color: #6ee7b7" if v == "Excellent"
             else "background-color: #78350f; color: #fbbf24" if v == "Good"
             else "background-color: #7f1d1d; color: #fca5a5" if v == "Needs Attention"
