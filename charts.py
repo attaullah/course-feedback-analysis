@@ -18,9 +18,9 @@ def radar_chart(row):
         r=values + values[:1],
         theta=labels + labels[:1],
         fill="toself",
-        fillcolor="rgba(99, 102, 241, 0.2)",
-        line=dict(color="#6366f1", width=2),
-        marker=dict(size=6, color="#6366f1"),
+        fillcolor="rgba(136, 13, 30, 0.2)",
+        line=dict(color="#880d1e", width=2),
+        marker=dict(size=6, color="#880d1e"),
     ))
     fig.update_layout(
         polar=dict(

@@ -71,7 +71,7 @@ html, body, .stApp { font-family: 'Inter', sans-serif; }
 
 /* ── Animated gradient header banner ── */
 .app-header {
-    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 25%, #4338ca 50%, #6366f1 75%, #818cf8 100%);
+    background: linear-gradient(135deg, #3f020a 0%, #500713 25%, #6a0412 50%, #880d1e 75%, #a82033 100%);
     background-size: 300% 300%;
     animation: gradientShift 8s ease infinite;
     border-radius: 16px;
@@ -80,7 +80,7 @@ html, body, .stApp { font-family: 'Inter', sans-serif; }
     display: flex;
     align-items: center;
     gap: 24px;
-    box-shadow: 0 8px 32px rgba(99, 102, 241, 0.3);
+    box-shadow: 0 8px 32px rgba(136, 13, 30, 0.3);
     border: 1px solid rgba(255,255,255,0.1);
 }
 @keyframes gradientShift {
@@ -93,7 +93,7 @@ html, body, .stApp { font-family: 'Inter', sans-serif; }
     height: 80px;
     border-radius: 50%;
     border: 3px solid rgba(255,255,255,0.3);
-    box-shadow: 0 0 20px rgba(99,102,241,0.5);
+    box-shadow: 0 0 20px rgba(136, 13, 30, 0.5);
     object-fit: contain;
     background: white;
 }
@@ -113,9 +113,9 @@ html, body, .stApp { font-family: 'Inter', sans-serif; }
 
 /* ── Metric cards with glow ── */
 div[data-testid="stMetric"] {
-    background: linear-gradient(135deg, rgba(99,102,241,0.12), rgba(168,85,247,0.08));
+    background: linear-gradient(135deg, rgba(136, 13, 30, 0.12), rgba(217, 70, 239, 0.08));
     backdrop-filter: blur(10px);
-    border: 1px solid rgba(99,102,241,0.2);
+    border: 1px solid rgba(136, 13, 30, 0.25);
     border-radius: 14px;
     padding: 18px 22px;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -123,8 +123,8 @@ div[data-testid="stMetric"] {
 }
 div[data-testid="stMetric"]:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 30px rgba(99,102,241,0.25);
-    border-color: rgba(99,102,241,0.4);
+    box-shadow: 0 8px 30px rgba(136, 13, 30, 0.3);
+    border-color: rgba(136, 13, 30, 0.45);
 }
 div[data-testid="stMetric"] label {
     font-size: 0.78rem;
@@ -140,7 +140,7 @@ div[data-testid="stMetric"] [data-testid="stMetricValue"] {
 
 /* ── Sidebar ── */
 section[data-testid="stSidebar"] {
-    background: linear-gradient(180deg, #0c0c1d 0%, #141432 50%, #1a1a3e 100%);
+    background: linear-gradient(180deg, #180206 0%, #28050c 50%, #380a13 100%);
 }
 .sidebar-logo-container {
     text-align: center;
@@ -150,8 +150,8 @@ section[data-testid="stSidebar"] {
     width: 100px;
     height: 100px;
     border-radius: 50%;
-    border: 3px solid rgba(99,102,241,0.4);
-    box-shadow: 0 0 24px rgba(99,102,241,0.3);
+    border: 3px solid rgba(136, 13, 30, 0.45);
+    box-shadow: 0 0 24px rgba(136, 13, 30, 0.35);
     object-fit: contain;
     background: white;
     transition: transform 0.3s;
@@ -165,7 +165,7 @@ section[data-testid="stSidebar"] {
 }
 .sidebar-logo-container .dept-name {
     font-size: 0.7rem;
-    color: rgba(129,140,248,0.7);
+    color: rgba(244, 63, 94, 0.7);
     margin-top: 2px;
 }
 
@@ -177,25 +177,25 @@ button[data-baseweb="tab"] {
     transition: all 0.2s !important;
 }
 button[data-baseweb="tab"]:hover {
-    background: rgba(99,102,241,0.1) !important;
+    background: rgba(136, 13, 30, 0.1) !important;
 }
 
 /* ── Expanders ── */
 details {
-    border: 1px solid rgba(99,102,241,0.15) !important;
+    border: 1px solid rgba(136, 13, 30, 0.18) !important;
     border-radius: 12px !important;
-    background: rgba(99,102,241,0.03) !important;
+    background: rgba(136, 13, 30, 0.04) !important;
     transition: all 0.2s !important;
 }
 details:hover {
-    border-color: rgba(99,102,241,0.3) !important;
+    border-color: rgba(136, 13, 30, 0.35) !important;
 }
 
 /* ── Section headers ── */
 .section-header {
-    background: linear-gradient(90deg, rgba(99,102,241,0.18), rgba(99,102,241,0.02), transparent);
+    background: linear-gradient(90deg, rgba(136, 13, 30, 0.18), rgba(136, 13, 30, 0.02), transparent);
     padding: 10px 18px;
-    border-left: 4px solid #6366f1;
+    border-left: 4px solid #880d1e;
     border-radius: 0 10px 10px 0;
     margin: 24px 0 12px 0;
     font-size: 1.05rem;
@@ -212,8 +212,8 @@ details:hover {
     width: 120px;
     height: 120px;
     border-radius: 50%;
-    border: 4px solid rgba(99,102,241,0.3);
-    box-shadow: 0 0 40px rgba(99,102,241,0.25);
+    border: 4px solid rgba(136, 13, 30, 0.35);
+    box-shadow: 0 0 40px rgba(136, 13, 30, 0.3);
     object-fit: contain;
     background: white;
     margin-bottom: 16px;
@@ -221,7 +221,7 @@ details:hover {
 .landing-hero h1 {
     font-size: 2rem;
     font-weight: 800;
-    background: linear-gradient(135deg, #818cf8, #c084fc);
+    background: linear-gradient(135deg, #f43f5e, #fda4af);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     margin-bottom: 4px;
@@ -233,8 +233,8 @@ details:hover {
 
 /* ── Feature cards on landing ── */
 .feature-card {
-    background: linear-gradient(135deg, rgba(99,102,241,0.08), rgba(168,85,247,0.05));
-    border: 1px solid rgba(99,102,241,0.15);
+    background: linear-gradient(135deg, rgba(136, 13, 30, 0.08), rgba(217, 70, 239, 0.05));
+    border: 1px solid rgba(136, 13, 30, 0.18);
     border-radius: 14px;
     padding: 24px;
     text-align: center;
@@ -243,8 +243,8 @@ details:hover {
 }
 .feature-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(99,102,241,0.3);
-    box-shadow: 0 8px 24px rgba(99,102,241,0.15);
+    border-color: rgba(136, 13, 30, 0.35);
+    box-shadow: 0 8px 24px rgba(136, 13, 30, 0.2);
 }
 .feature-card .icon { font-size: 2.2rem; margin-bottom: 10px; }
 .feature-card h3 { font-size: 1rem; font-weight: 700; margin: 0 0 6px 0; }
@@ -273,7 +273,7 @@ details:hover {
 .dl-btn {
     display: inline-block;
     padding: 10px 20px;
-    background: linear-gradient(135deg, #4338ca, #6366f1);
+    background: linear-gradient(135deg, #6a0412, #880d1e);
     color: white !important;
     border-radius: 10px;
     text-decoration: none;
@@ -285,7 +285,7 @@ details:hover {
 }
 .dl-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(99,102,241,0.3);
+    box-shadow: 0 6px 20px rgba(136, 13, 30, 0.35);
 }
 </style>
 """, unsafe_allow_html=True)

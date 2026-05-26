@@ -45,8 +45,8 @@ def _make_radar_image(row, output_dir="reports/radar"):
     angles_plot = angles + angles[:1]
 
     fig, ax = plt.subplots(figsize=(4, 4), subplot_kw=dict(polar=True))
-    ax.plot(angles_plot, values_plot, linewidth=2, color="#6366f1")
-    ax.fill(angles_plot, values_plot, alpha=0.25, color="#6366f1")
+    ax.plot(angles_plot, values_plot, linewidth=2, color="#880d1e")
+    ax.fill(angles_plot, values_plot, alpha=0.25, color="#880d1e")
     ax.set_thetagrids(np.degrees(angles), labels, fontsize=8)
     ax.set_ylim(0, 5)
     ax.set_title(f"{row['Course']}", pad=20, fontsize=10)
@@ -89,7 +89,7 @@ def generate_course_pdf(row, output_dir="reports"):
     hr_data = [["" * 80]]
     hr = Table(hr_data, colWidths=[5.5 * inch])
     hr.setStyle(TableStyle([
-        ("LINEBELOW", (0, 0), (-1, 0), 1.5, colors.HexColor("#6366f1")),
+        ("LINEBELOW", (0, 0), (-1, 0), 1.5, colors.HexColor("#880d1e")),
     ]))
     story.append(hr)
     story.append(Spacer(1, 16))
@@ -122,7 +122,7 @@ def generate_course_pdf(row, output_dir="reports"):
 
     table = Table(table_data, colWidths=[3 * inch, 2 * inch])
     table.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#6366f1")),
+        ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#880d1e")),
         ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
         ("GRID", (0, 0), (-1, -1), 0.5, colors.grey),
         ("ALIGN", (1, 1), (-1, -1), "CENTER"),
