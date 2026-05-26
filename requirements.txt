@@ -7,3 +7,4 @@ reportlab
 nltk
 wordcloud
 pyyaml
+streamlit-facade
